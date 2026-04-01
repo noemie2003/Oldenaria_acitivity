@@ -1,0 +1,1 @@
+# Migration Fix TODO&#10;&#10;- [x] Step 1: Rename migration file database/migrations/2026_04_01_072353_create_inventories_table.php → database/migrations/2026_04_01_072354_create_inventories_table.php&#10;- [ ] Step 2: Test with php artisan migrate:fresh --seed&#10;- [ ] Step 3: Mark complete if successful
